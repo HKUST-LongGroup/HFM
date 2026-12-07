@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.log
+data/
+exp/
+checkpoints/
+.venv/
+
+# Local environments, credentials, editor files and generated outputs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+outputs/
+logs/
+*.tar.gz

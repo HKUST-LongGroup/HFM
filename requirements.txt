@@ -1,0 +1,11 @@
+# Install the matching CUDA build of PyTorch for your system first.
+torch==2.3.0
+torchvision==0.18.0
+numpy<2
+Pillow
+scipy
+tqdm
+ftfy
+regex
+gdown
+einops>=0.6
