@@ -118,4 +118,4 @@ If you find this work useful, please cite:
 
 ## Acknowledgments
 
-This implementation builds on [CLIP](https://github.com/openai/CLIP), [CLIP-LoRA](https://github.com/MaxZanella/CLIP-LoRA), [CoOp](https://github.com/KaiyangZhou/CoOp), [CoCoOp](https://github.com/KaiyangZhou/CoOp), [CLIP-Adapter](https://github.com/gaopengcuhk/CLIP-Adapter), [MERU](https://github.com/facebookresearch/meru), and the [MAR](https://github.com/LTH14/mar) network architecture. We thank the authors for their research and open-source contributions.
+This implementation builds on [FMA](https://github.com/HKUST-LongGroup/FMA), [CLIP](https://github.com/openai/CLIP), [CLIP-LoRA](https://github.com/MaxZanella/CLIP-LoRA), [CoOp](https://github.com/KaiyangZhou/CoOp), [CoCoOp](https://github.com/KaiyangZhou/CoOp), [CLIP-Adapter](https://github.com/gaopengcuhk/CLIP-Adapter), [MERU](https://github.com/facebookresearch/meru), and the [MAR](https://github.com/LTH14/mar) network architecture. We thank the authors for their research and open-source contributions.
