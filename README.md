@@ -2,7 +2,7 @@
 
 **ICML 2026**
 
-[Lin Li](https://muktilin.github.io/), Ziqi Jiang, Gefan Ye, Zhenqi He, Jiahui Li, Jun Xiao, Kwang-Ting Cheng, and Long Chen
+Lin Li, Ziqi Jiang, Gefan Ye, Zhenqi He, Jiahui Li, Jun Xiao, Kwang-Ting Cheng, and Long Chen
 
 [**Paper**](https://proceedings.mlr.press/v306/li26bt.html) · [**arXiv**](https://arxiv.org/abs/2602.20479) · [**Dataset preparation**](DATASETS.md)
 
