@@ -95,7 +95,7 @@ DRY_RUN=1 bash sh/run_all.sh
 
 ## Checkpoints
 
-Checkpoints for the experiments reported in our paper are available on [Hugging Face: Mukti233/HFM](https://huggingface.co/Mukti233/HFM).
+Checkpoints for the experiments reported in our paper are available on [Hugging Face: Mukti233/HFM-checkpoints](https://huggingface.co/Mukti233/HFM-checkpoints).
 
 ## Citation
 
